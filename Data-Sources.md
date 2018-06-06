@@ -25,3 +25,6 @@ http://rowopendata-rmw.opendata.arcgis.com/datasets/8556e15d83d649e69f5806054c83
 Kitchener: http://rowopendata-rmw.opendata.arcgis.com/datasets/KitchenerGIS::votingsubdivisions
 Waterloo: http://rowopendata-rmw.opendata.arcgis.com/datasets/City-of-Waterloo::polling-boundaries-2014 
 TODO: Find polling boundary data for Cambridge and/or the townships...
+
+# Open data portal gathering candidate information
+https://rowopendata-rmw.opendata.arcgis.com/datasets/5d4fedfd1ed24206a6ca43913ba7de8c_0
