@@ -3,9 +3,9 @@ See Issue #4 for more information about this page.
 
 # Websites about how to run
 
-https://learnhowtorun.com/
-https://www.democracykit.org/
-http://www.mah.gov.on.ca/Page18735.aspx
+* https://learnhowtorun.com/
+* https://www.democracykit.org/
+* http://www.mah.gov.on.ca/Page18735.aspx : Official information from Ontario government
 
 # FAQ
 
@@ -16,7 +16,7 @@ http://www.mah.gov.on.ca/Page18735.aspx
 * What does a [insert position here] do?
 * Are there training sessions or resources I can use?
 * What position of government should I run for?
-
+* What do the different levels of government do?
 
 
 # Historical information from 2014
