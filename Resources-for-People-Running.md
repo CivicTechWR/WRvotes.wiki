@@ -9,14 +9,49 @@ See Issue #4 for more information about this page.
 
 # FAQ
 
-* What steps are involved in order to run?
-* Can I run if I have a job?
-* What's my financial commitment?
-* What's the time commitment?
-* What does a [insert position here] do?
-* Are there training sessions or resources I can use?
-* What position of government should I run for?
-* What do the different levels of government do?
+## What steps are involved in order to run?
+
+You must find an eligible position to run in.
+
+You must fill out a nomination form. 
+
+You must pay a fee to the municipal clerk. For leadership positions (mayor, Regional chair...) the fee is $200. For other positions the fee is $100. 
+
+You will want to open a separate bank account for the campaign. The exception to this is if you will not spend or raise any money at all (including money out of your own pocket). [DO YOU NEED A FINANCIAL OFFICER?]
+
+You will need to get 25 endorsing signatures for your campaign, unless you are running for a position which has fewer than 4000 electors. [IS THIS TRUE FOR ANYTHING? FRENCH LANGUAGE SCHOOL BOARDS?]
+
+Although this is not required, you will want to put together a campaign team, a website, and other campaign materials. [WHERE DO PEOPLE GO FOR MORE INFO?]
+
+See the [Nominations](http://www.mah.gov.on.ca/Page18735.aspx#nominations) section of the 2018 Municipal Candidates' guide for more information. 
+
+## Can I run if I have a job?
+
+In general, yes. However, you may not work for a municipality and hold office for that same municipality. If you work for a municipality you will have to go on a leave of absence in order to run for office, and you will have to resign from your job if you win. 
+
+There are a few other professions which are also barred from holding office: judges, MPs, MPPs, and senators. Inmates are also prohibited from running for office. 
+
+For more information, see the [eligibility to run for election](http://www.mah.gov.on.ca/Page18735.aspx#eligibility) in the 2018 Candidates' guide.
+
+## What's my financial commitment?
+
+At minimum you will need to pay the nomination fee. Beyond that you may raise money for your campaign. 
+
+There are limits as to how much you may spend on your campaign. These vary by position and number of electors. [MORE INFO]
+
+[PAPERWORK AFTERWARDS]
+
+See the [Finances](http://www.mah.gov.on.ca/Page18735.aspx#finance) section of the 2018 Municipal Candidates' Guide for more detailed information. There are several rules that must be followed, and you should abide by them carefully. 
+
+# What's the time commitment?
+
+## What does a [insert position here] do?
+
+## Are there training sessions or resources I can use?
+
+## What position of government should I run for?
+
+## What do the different levels of government do?
 
 
 # Historical information from 2014
