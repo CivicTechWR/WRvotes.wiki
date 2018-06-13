@@ -27,9 +27,9 @@ See the [Nominations](http://www.mah.gov.on.ca/Page18735.aspx#nominations) secti
 
 ## Can I run if I have a job?
 
-In general, yes. However, you may not work for a municipality and hold office for that same municipality. If you work for a municipality you will have to go on a leave of absence in order to run for office, and you will have to resign from your job if you win. 
+In general, yes. Many people take a leave of absence from their jobs while running, but in most cases you don't have to. 
 
-There are a few other professions which are also barred from holding office: judges, MPs, MPPs, and senators. Inmates are also prohibited from running for office. 
+There are some jobs where you must take a leave of absence in order to run, and must resign from your job if you win your seat. For example, you may not work for a municipality and run for office there. There are also restrictions for other people, including MPs, MPPs, senators, and inmates. 
 
 For more information, see the [eligibility to run for election](http://www.mah.gov.on.ca/Page18735.aspx#eligibility) in the 2018 Candidates' guide.
 
@@ -43,7 +43,7 @@ There are limits as to how much you may spend on your campaign. These vary by po
 
 See the [Finances](http://www.mah.gov.on.ca/Page18735.aspx#finance) section of the 2018 Municipal Candidates' Guide for more detailed information. There are several rules that must be followed, and you should abide by them carefully. 
 
-# What's the time commitment?
+## What's the time commitment?
 
 ## What does a [insert position here] do?
 
@@ -62,6 +62,7 @@ There are many surveys from special interest groups. These may be helpful for ca
 * [CTV News Videos](https://kitchener.ctvnews.ca/ctv-interviews-candidates-for-mayor-chair-jobs-in-waterloo-region-guelph-1.2057063)
 * [Better Choices Waterloo Region](http://betterchoiceswr.ca/)
 * [Kitchener Post](https://web.archive.org/web/20150119043701/https://www.kitchenerpost.ca/tag/kitchenervotes/) (via Wayback Machine)
+* [570 News](https://web.archive.org/web/20141127153110/http://www.570news.com/category/2014-municipal-election/) (via Wayback Machine)
 
 http://www.waterlooregionconnected.com/showthread.php?tid=149
 
