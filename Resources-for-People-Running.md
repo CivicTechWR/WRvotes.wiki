@@ -4,6 +4,7 @@ See Issue #4 for more information about this page.
 # Websites about how to run
 
 * https://learnhowtorun.com/
+* http://gettingtothegate.com/ : Online course by Equal Voice, for women. Requires registration.
 * https://www.democracykit.org/
 * http://www.mah.gov.on.ca/Page18735.aspx : Official information from Ontario government
 
