@@ -62,15 +62,17 @@ There are many surveys from special interest groups. These may be helpful for ca
 * [Architectural Conservancy Ontario](http://www.aconwr.ca/heritage-and-municipal-elections-2014/)
 * [Tri-Cities Transport Action Group](http://tritag.ca/election2014/)
 * [Waterloo Region Rainbow Coalition](http://yourwrrc.ca/2014/10/2014-municipal-election-survey-results/)
-
+* [Greater Kitchener-Waterloo Chamber of Commerce](http://greaterkwchamber.com/physician-recruitment-advocacy/policy-advocacy/municipal-councillor-candidate-survey-results/)
+* [Cambridge Chamber of Commerce Video Interviews](http://cambridgechamber.com/2014MunicipalElection.htm)
+* [Fair Vote Canada Waterloo Region](http://www.fairvotewrc.ca/regional-council-candidates-single-transferable-vote/)
 
 There is also archived profiles and news coverage from 2014: 
 
-* [Cambridge Chamber of Commerce Video Interviews](http://cambridgechamber.com/2014MunicipalElection.htm)
 * [CTV News Videos](https://kitchener.ctvnews.ca/ctv-interviews-candidates-for-mayor-chair-jobs-in-waterloo-region-guelph-1.2057063)
 * [Kitchener Post](https://web.archive.org/web/20150119043701/https://www.kitchenerpost.ca/tag/kitchenervotes/) (via Wayback Machine)
 * [570 News](https://web.archive.org/web/20141127153110/http://www.570news.com/category/2014-municipal-election/) (via Wayback Machine)
 * [Kitchener Citizen](https://issuu.com/kitchenercitizen/docs/kitchenercitizenoct2014fin)
+* [CBC](http://www.cbc.ca/kitchener-waterloo/features/kitchener-votes-2014/)
 
 
 http://www.waterlooregionconnected.com/showthread.php?tid=149
