@@ -39,6 +39,8 @@ There are four different school boards in the Region of Waterloo, and each schoo
 
 Once your school board and geographic area is determined, you may vote for the number of trustee seats available in that geographic area. For example, if you are voting for the English-language public school board and your geographic area is electing three trustees, then you may cast up to three votes.
 
+[THIS IS A WORDY WALL OF TEXT. SPLIT IT UP.]
+
 ## Do I have to vote for everything?
 
 No. You may vote in as many races as you feel comfortable.
@@ -52,6 +54,8 @@ There are a lot of positions to vote for in municipal elections, and candidates 
 - Attend all-candidates meetings for the races, or watch/listen to recordings of all-candidates meetings. This will cost you 2-4 hours per meeting, but is an effective way of comparing candidates against each other.
 
 - Visit candidate websites and/or social media presences. This can give you a sense of what candidates stand for and whether their views correspond to yours, but is not great for comparing candidates. 
+
+- Read the answers to surveys posted by special interest groups. Reading responses from different (especially opposed) groups is a good way to assess how candidates respond differently to different audiences. 
 
 - Read news coverage of candidates. Beware that some news coverage on social media feeds are written by advocates for political candidates.
 
