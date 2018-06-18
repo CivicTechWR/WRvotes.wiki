@@ -60,3 +60,11 @@ There are also less effective strategies, such as voting for whatever candidate 
 ## I don't know much about the issues? What do I do?
 
 ## I don't feel informed enough to vote. What do I do?
+
+If you are stretched for time, you can follow one or two races and cast informed votes for those. The regional level of government is important, and many people do not pay sufficient attention to regional council candidates. Other influential positions are mayors and regional chair. 
+
+Spending an hour watching or listening to one all-candidates meeting can help you select the best candidates quickly.
+
+Alternatively, you can follow one or two races by reading the campaign literature (in printed form or on the Internet) from the contenders, and choosing the candidates that match your views most closely. 
+
+[CAN YOU DECLINE YOUR BALLOT??]
