@@ -73,7 +73,10 @@ There is also archived profiles and news coverage from 2014:
 * [570 News](https://web.archive.org/web/20141127153110/http://www.570news.com/category/2014-municipal-election/) (via Wayback Machine)
 * [Kitchener Citizen](https://issuu.com/kitchenercitizen/docs/kitchenercitizenoct2014fin)
 * [CBC](http://www.cbc.ca/kitchener-waterloo/features/kitchener-votes-2014/)
-
+* [Kitchener Record](https://web.archive.org/web/20141223185754/http://www.therecord.com/publication-topics/waterlooregionrecord/4834554-waterloo-region-votes-2014) (via Wayback Machine)
+* [Cambridge Times](http://www.cambridgetimes.ca/cambridge-on-news/municipal-election) (look in previous pages for historical information -- they are reusing the tag for the 2018 election)
+* [University of Waterloo Imprint -- Ward 6 only](http://s3.amazonaws.com/UWPublications/Imprint/2014-15_v37/Imprint_2014-10-10_v37_i13.pdf) (see page 3)
+* [Immigration Waterloo Region](https://web.archive.org/web/20150103194331/http://www.immigrationwaterlooregion.ca/DOCS_ADMIN-1685248-v2-Municipal_Election_Survey_Results_2014.pdf) (via Wayback Machine)
 
 http://www.waterlooregionconnected.com/showthread.php?tid=149
 
