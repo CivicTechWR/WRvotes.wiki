@@ -58,11 +58,20 @@ See the [Finances](http://www.mah.gov.on.ca/Page18735.aspx#finance) section of t
 
 There are many surveys from special interest groups. These may be helpful for candidates who want to become familiar with issues they may be asked about during the election. Some of these groups may ask similar questions again.
 
+* [Better Choices Waterloo Region](http://betterchoiceswr.ca/)
+* [Architectural Conservancy Ontario](http://www.aconwr.ca/heritage-and-municipal-elections-2014/)
+* [Tri-Cities Transport Action Group](http://tritag.ca/election2014/)
+* [Waterloo Region Rainbow Coalition](http://yourwrrc.ca/2014/10/2014-municipal-election-survey-results/)
+
+
+There is also archived profiles and news coverage from 2014: 
+
 * [Cambridge Chamber of Commerce Video Interviews](http://cambridgechamber.com/2014MunicipalElection.htm)
 * [CTV News Videos](https://kitchener.ctvnews.ca/ctv-interviews-candidates-for-mayor-chair-jobs-in-waterloo-region-guelph-1.2057063)
-* [Better Choices Waterloo Region](http://betterchoiceswr.ca/)
 * [Kitchener Post](https://web.archive.org/web/20150119043701/https://www.kitchenerpost.ca/tag/kitchenervotes/) (via Wayback Machine)
 * [570 News](https://web.archive.org/web/20141127153110/http://www.570news.com/category/2014-municipal-election/) (via Wayback Machine)
+* [Kitchener Citizen](https://issuu.com/kitchenercitizen/docs/kitchenercitizenoct2014fin)
+
 
 http://www.waterlooregionconnected.com/showthread.php?tid=149
 
