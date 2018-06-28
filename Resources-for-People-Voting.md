@@ -1,3 +1,7 @@
+# Websites
+
+* https://www.regionofwaterloo.ca/en/regional-government/elections.aspx : Good overview of the rules
+
 # FAQ
 
 ## What is this election, anyways? I thought we just had an election!
