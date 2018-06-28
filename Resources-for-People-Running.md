@@ -8,6 +8,7 @@ See Issue #4 for more information about this page.
 * https://www.democracykit.org/
 * http://www.mah.gov.on.ca/Page18735.aspx : Official information from Ontario government
 * https://www.wrdsb.ca/trustees/about/become-a-trustee/ : How to become a school trustee
+* http://www.elections.ontarioschooltrustees.org/Resources/pdf/OESC_Making_A_Difference_For_Kids_English.pdf : PDF guide for potential school trustees
 
 # FAQ
 
