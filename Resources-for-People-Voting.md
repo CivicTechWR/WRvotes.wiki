@@ -6,9 +6,9 @@ Ontario held a provincial election on June 7, 2018. Every four years municipalit
 
 ## Can I vote?
 
-You may vote if you are a Canadian citizen who resides in Waterloo Region or owns property here. [OR WORKS HERE? CHECK] You must also be on the voter's list: see <https://voterlookup.ca> to see whether you are registered.
+You may vote if you are a Canadian citizen who resides in Waterloo Region or owns property here. You must also be on the voter's list: see <https://voterlookup.ca> to see whether you are registered.
 
-There are some exceptions to this rule; for details see [WHERE?]
+There are some exceptions to this rule; for details see the Region of Waterloo pages here: https://www.regionofwaterloo.ca/en/regional-government/elections.aspx
 
 ## Why should I bother to vote?
 
