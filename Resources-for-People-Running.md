@@ -7,6 +7,7 @@ See Issue #4 for more information about this page.
 * http://gettingtothegate.com/ : Online course by Equal Voice, for women. Requires registration.
 * https://www.democracykit.org/
 * http://www.mah.gov.on.ca/Page18735.aspx : Official information from Ontario government
+* https://www.wrdsb.ca/trustees/about/become-a-trustee/ : How to become a school trustee
 
 # FAQ
 
