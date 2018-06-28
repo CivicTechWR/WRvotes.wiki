@@ -6,12 +6,18 @@ Ontario held a provincial election on June 7, 2018. Every four years municipalit
 
 ## Can I vote?
 
+You may vote if you are a Canadian citizen who resides in Waterloo Region or owns property here. [OR WORKS HERE? CHECK] You must also be on the voter's list: see <https://voterlookup.ca> to see whether you are registered.
+
+There are some exceptions to this rule; for details see [WHERE?]
+
 ## Why should I bother to vote?
 
 - Student housing bylaw
 - Transit and roads
 - Garbage and recycling
 - Low voter turnout means your vote counts more
+- Property tax increases, stormwater rate increases
+- Weird NIMBYish policies (RIENS, PARTS)
 
 ## I am a student. Can I vote? If so do I vote at home or at school?
 
@@ -19,15 +25,19 @@ If you are eligible to vote and your home ward is different from your residence 
 
 ## Where do I vote?
 
+[LOOKUP ON voterlookup.ca?? ONLY ON YOUR VOTER CARD?]
+
 ## Wow. There are so many things to vote for. What are they all?
 
 Generally you will be able to cast votes for the following levels of government: 
 
-- Regional government
-- Your city or township government
-- Your local school board
+- Regional government (regional chair for everyone + regional councillors for those in Kitchener, Cambridge or Waterloo)
+- Your city or township government (a mayor + a ward representative)
+- Your local school board (one or more representatives depending on your location and school board)
 
 All of these positions are up for re-election each four year term. 
+
+## How is our municipal government organized?
 
 Our regional government is called "The Region of Waterloo". It is led by a regional council consisting of a regional chair, mayors of the cities and townships, and some regional councillors. In addition to their mayors, the cities elect additional members to regional council: Kitchener gets four, and Waterloo and Cambridge get two each. 
 
@@ -40,6 +50,8 @@ There are four different school boards in the Region of Waterloo, and each schoo
 Once your school board and geographic area is determined, you may vote for the number of trustee seats available in that geographic area. For example, if you are voting for the English-language public school board and your geographic area is electing three trustees, then you may cast up to three votes.
 
 [THIS IS A WORDY WALL OF TEXT. SPLIT IT UP.]
+
+## What do the different levels of government do?
 
 ## Do I have to vote for everything?
 
