@@ -52,7 +52,29 @@ See the [Finances](http://www.mah.gov.on.ca/Page18735.aspx#finance) section of t
 
 ## Are there training sessions or resources I can use?
 
+For School board trustees: http://www.elections.ontarioschooltrustees.org/
+
 ## What position of government should I run for?
+
+## How many representatives are elected to each role?
+
+For mayor, ward councillors, and regional chair, there's one representative per office. Regional council is also composed of the mayors of each municipality, along with the regional councillor positions mentioned below.
+
+| Role | Municipality | Number of Representatives |
+| ---- | ------------ | --- | 
+| Regional Chair | Region | 1 |
+| Regional Councillor | Waterloo | 2 |
+| Regional Councillor | Kitchener | 4 |
+| Regional Councillor | Cambridge | 2 |
+| WRDSB Trustee | Waterloo/Wilmot | 3 |
+| WRDSB Trustee | Woolwich/Wellesly | 1 |
+| WRDSB Trustee | Kitchener | 4 |
+| WRDSB Trustee | Cambridge/North Dumfries | 3 |
+| WCDSB Trustee | Waterloo/Woolwich/Wellesly | 2 |
+| WCDSB Trustee | Kitchener/Wilmot | 4 |
+| WCDSB Trustee | Cambridge/North Dumfries | 3 |
+| Conseil Scolaire Viamode | Huron, Middlesex, Perth, Waterloo, Wellington | 1 |
+| Conseil Scolaire Catholique | Brant-Haldimand-Norfolk-Waterloo | 1 | 
 
 ## What do the different levels of government do?
 
