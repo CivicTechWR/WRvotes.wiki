@@ -23,6 +23,8 @@ There are some exceptions to this rule; for details see the Region of Waterloo p
 - Property tax increases, stormwater rate increases
 - Weird NIMBYish policies (RIENS, PARTS)
 
+Politicans pay attention to demographics that vote. 
+
 ## I am a student. Can I vote? If so do I vote at home or at school?
 
 If you are eligible to vote and your home ward is different from your residence at college or university, then you may be eligible to vote in **both** places! [LINK TO ELECTIONS WEBSITE]
