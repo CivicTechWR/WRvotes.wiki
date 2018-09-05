@@ -28,3 +28,7 @@ TODO: Find polling boundary data for Cambridge and/or the townships...
 
 # Open data portal gathering candidate information
 https://rowopendata-rmw.opendata.arcgis.com/datasets/5d4fedfd1ed24206a6ca43913ba7de8c_0
+
+# RSS feeds for newspapers
+
+https://gist.github.com/pnijjar/f27bf679a09f5e8125c5383dd37d24f7
