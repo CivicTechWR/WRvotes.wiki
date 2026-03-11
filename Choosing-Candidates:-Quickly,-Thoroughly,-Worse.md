@@ -1,5 +1,4 @@
-Choosing Who to Vote For: Quicker, More Thorough, Worse
-================================================
+
 
 (Note: This is probably more opinionated than should be published on
 Waterloo Region Votes. It would also be good to run this by some
