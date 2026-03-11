@@ -58,5 +58,6 @@ Ward 3)
 + How would you keep track of who to vote for?
 + How do you figure out what school board to vote for?
 
++ How do you find out what your local councillor does?
 
 
