@@ -150,7 +150,7 @@ accomplishments (or lack thereof), and to compare the vision they
 express in their campaign literature with their day to day decisions
 as an elected official. 
 
-Candidates will choose *flattering portraits** of themselves on lawn
+Candidates will choose **flattering portraits** of themselves on lawn
 signs and campaign materials. Just because somebody is pretty does not
 mean they will be an effective elected official (and the converse is
 also true). 
