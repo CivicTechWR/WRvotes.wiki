@@ -39,31 +39,32 @@ TOP TIP: Keep it consistent
 *Guide for iPhone users: https://headshots-inc.com/blog/how-to-take-professional-headshots-at-home/
 
 # Resources
-Municipal Elections Act: https://www.ontario.ca/laws/statute/96m32
-Ontario Municipal Elections information: https://www.ontario.ca/page/municipal-elections
-AMO Municipal Elections information: https://www.amo.on.ca/about-us/municipal-101/municipal-elections
 
-2022 Nomination form: https://www.regionofwaterloo.ca/en/regional-government/resources/2022-Election/2022-Municipal-Election-Form-1---Nomination_Form.pdf
-Endorsement of Nomination Form
+- Municipal Elections Act: https://www.ontario.ca/laws/statute/96m32
+- Ontario Municipal Elections information: https://www.ontario.ca/page/municipal-elections
+- AMO Municipal Elections information: https://www.amo.on.ca/about-us/municipal-101/municipal-elections
 
-Region of Waterloo Election information: https://www.regionofwaterloo.ca/en/regional-government/elections.aspx
+- 2022 Nomination form: https://www.regionofwaterloo.ca/en/regional-government/resources/2022-Election/2022-Municipal-Election-Form-1---Nomination_Form.pdf
+- Endorsement of Nomination Form
 
-City of Cambridge Election information: https://www.cambridge.ca/en/learn-about/Elections.aspx
-City of Kitchener Election information: https://www.kitchener.ca/en/council-and-city-administration/election.aspx
-City of Waterloo Election information: https://www.waterloo.ca/en/government/elections.aspx
+- Region of Waterloo Election information: https://www.regionofwaterloo.ca/en/regional-government/elections.aspx
 
-Township of North Dumfries Election information: https://www.northdumfries.ca/township-services/municipal-elections/
-Township of Wilmot Election information: https://www.wilmot.ca/township-office/elections/
-Township of Wellesley Election information: https://www.wellesley.ca/council-and-administration/election/
-Township of Woolwich Election information: https://www.woolwich.ca/learn-about/election/
+- City of Cambridge Election information: https://www.cambridge.ca/en/learn-about/Elections.aspx
+- City of Kitchener Election information: https://www.kitchener.ca/en/council-and-city-administration/election.aspx
+- City of Waterloo Election information: https://www.waterloo.ca/en/government/elections.aspx
 
-Register of Future Voters: https://www.registertovoteon.ca/register-of-future-voters
+- Township of North Dumfries Election information: https://www.northdumfries.ca/township-services/municipal-elections/
+- Township of Wilmot Election information: https://www.wilmot.ca/township-office/elections/
+- Township of Wellesley Election information: https://www.wellesley.ca/council-and-administration/election/
+- Township of Woolwich Election information: https://www.woolwich.ca/learn-about/election/
+
+- Register of Future Voters: https://www.registertovoteon.ca/register-of-future-voters
 
 #Ideas for groups running surveys
 
--Collaborate! COnnect with other groups
--Here's what we suggest about sharing the results
--collective list of groups to reach out to 
+- Collaborate! COnnect with other groups
+- Here's what we suggest about sharing the results
+- collective list of groups to reach out to 
 
 
 
