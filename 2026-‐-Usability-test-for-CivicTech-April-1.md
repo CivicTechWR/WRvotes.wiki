@@ -57,12 +57,11 @@ Let's say you heard there's a municipal election happening this year and you wan
 > Direct users to 'Learn About Your Candidates' pages 
 
 3. What do you think this page is?
-- In your own words, can you tell me which positions you could vote for and what they do? 
-- How would you decide who to vote for? 
+- In your own words, can you tell me which positions you could vote for and what they do?
+- How would you decide who to vote for? What information would you want to make this decision?
+- Explain what you think the different media categories are for. Which ones do you think would be most helpful in making your decision?
 - How would you remember your decision on who you're voting for?
-
-4. What do you think the sections under 'All Candidate Meeting Recordings' are for?  
-- What information is missing that would be useful for you? 
+- What is missing from the page that you would want?
 
 *Optional* 5. What do you think the worksheet is for? 
 > Direct user to open one
