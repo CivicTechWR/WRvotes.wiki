@@ -12,6 +12,7 @@
 * 15-minute usability tests 
 * 1 facilitator and at least 1 note taker
 * Record session if user consents
+- set up a zoom, teams, google meeting that lets you record your screen and audio. Join and share your screen and start recording when user gives consent. 
 * Test on April 1st with CivicTech participants 
 
 ## Participants 
@@ -35,7 +36,45 @@ As you complete tasks please describe out loud what you are thinking, as well as
 
 Before we look at the website, we'd like to know more about what you know about the municipal election currently: 
 * Have you voted in the municipal election before?
-> How did you find 
-What do you know about the upcoming municipal election? What positions can you vote for in you riding?
+- How did you find out information about the last election? 
 
+* What do you know about the upcoming municipal election? 
+- What positions can you vote for in your riding?
 
+* What information are you interested in knowing about the municipal election? 
+
+### Evaluative questions 
+
+Alright now we are going to give you some scenarios to test the website. 
+
+Let's say you heard there's a municipal election happening this year and you wanted more information. You search online and land on the following page. 
+
+1. Take some time to look at this landing page and tell me what you think this website is for? 
+* What would you try to do next? 
+
+2. Lets imagine that you want to look up the candidates for your ward, where would you go to find that information? 
+
+> Direct users to 'Learn About Your Candidates' pages 
+
+3. What do you think this page is?
+- In your own words, can you tell me which positions you could vote for and what they do? 
+- How would you decide who to vote for? 
+- How would you remember your decision on who you're voting for?
+
+4. What do you think the sections under 'All Candidate Meeting Recordings' are for?  
+- What information is missing that would be useful for you? 
+
+*Optional* 5. What do you think the worksheet is for? 
+> Direct user to open one
+- What do you make of the worksheet?
+
+### Post-test questions
+
+Alright that brings us to the end of our test session, thank you so much for your feedback. To close off I have some post-test questions 
+* What do you like most about this website?
+* What do you like least?
+* What is one thing that would make this website more useful for you?
+* Any other comments or questions you have we didn’t get to address today?
+
+Thank you again, we also have an optional demographic survey, this helps us know the diversity of who we've talked to today. 
+https://forms.gle/wLF4sQ4AYf6pFzzq7 
