@@ -40,6 +40,7 @@ Before we look at the website, we'd like to know more about what you know about 
 
 * What do you know about the upcoming municipal election? 
 - What positions can you vote for in your riding?
+- How would you decide who to vote for? What information would you want to make this decision?
 
 * What information are you interested in knowing about the municipal election? 
 
