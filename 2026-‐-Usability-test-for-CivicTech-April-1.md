@@ -13,7 +13,7 @@
 * 1 facilitator and at least 1 note taker
 * Record session if user consents
 - set up a zoom, teams, google meeting that lets you record your screen and audio. Join and share your screen and start recording when user gives consent. 
-* Test on April 1st with CivicTech participants 
+* Test on April 1st with CivicTech participants - aim to test with 5-8 participants 
 
 ## Participants 
 General public users who:
