@@ -45,7 +45,7 @@ Before we look at the website, we'd like to know more about what you know about 
 
 ### Evaluative questions 
 
-Alright now we are going to give you some scenarios to test the website. 
+Alright now we are going to give you some scenarios to test the website. Our website uses data from the 2022 election but let's pretend that is for the upcoming election.
 
 Let's say you heard there's a municipal election happening this year and you wanted more information. You search online and land on the following page. 
 
