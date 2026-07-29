@@ -54,12 +54,15 @@ Let's say you heard there's a municipal election happening this year and you wan
 
 2. Please try to find the candidates running where you live. How would you go about it? 
 
+3. Are you registered to vote in this election? What on the website could help you find out?
+
 > Direct users to 'Learn About Your Candidates' pages 
 
-3. What do you think this page is?
-- In your own words, can you tell me which positions you could vote for and what they do?
-- How would you decide who to vote for? What information would you want to make this decision?
-- Explain what you think the different media categories are for. Which ones do you think would be most helpful in making your decision?
+4. What do you think this page is?
+- In your own words, can you tell me which positions you could vote for?
+- What does a school board do? How would you find out?
+- What information on this page would help you find out who to vote for? What information do you think would be most useful?
+- Did you notice there was extra media? What is it for? To what extent is it helpful?
 - How would you remember your decision on who you're voting for?
 - What is missing from the page that you would want?
 
