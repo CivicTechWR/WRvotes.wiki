@@ -52,9 +52,9 @@ Let's say you heard there's a municipal election happening this year and you wan
 * What things do you think you can do on the website?
 * What would you try to do next? 
 
-2. Please try to find the candidates running where you live. How would you go about it? 
+2. Are you registered to vote in this election? What on the website could help you find out?
 
-3. Are you registered to vote in this election? What on the website could help you find out?
+3. Please try to find the candidates running where you live. How would you go about it? 
 
 > Direct users to 'Learn About Your Candidates' pages 
 
@@ -62,13 +62,15 @@ Let's say you heard there's a municipal election happening this year and you wan
 - In your own words, can you tell me which positions you could vote for?
 - What does a school board do? How would you find out?
 - What information on this page would help you find out who to vote for? What information do you think would be most useful?
-- Did you notice there was extra media? What is it for? To what extent is it helpful?
-- How would you remember your decision on who you're voting for?
+- Did you notice there was extra media? What is it for? On a scale of 1 (not helpful at all) to 7 (invaluable) how would you rate its usefulness?
 - What is missing from the page that you would want?
 
-*Optional* 5. What do you think the worksheet is for? 
-> Direct user to open one
-- What do you make of the worksheet?
+5. How would you remember your decision on who you're voting for?
+- (Direct to worksheet) What can you use the worksheet for?
+- On a scale of 1 (not useful at all) to 7 (essential) how would you rate its usefulness?
+- What do you like about the worksheet?
+- What do you not like?
+- What is missing?
 
 ### Post-test questions
 
