@@ -63,10 +63,12 @@ Let's say you heard there's a municipal election happening this year and you wan
 - What does a school board do? How would you find out?
 - What information on this page would help you find out who to vote for? What information do you think would be most useful?
 - Did you notice there was extra media? What is it for? On a scale of 1 (not helpful at all) to 7 (invaluable) how would you rate its usefulness?
+- On a scale of 1 (not useful at all) to 7 (invaluable) how would you rate this candidate listing page? Why?
 - What is missing from the page that you would want?
 
 5. How would you remember your decision on who you're voting for?
-- (Direct to worksheet) What can you use the worksheet for?
+> Direct user to worksheet
+- What can you use the worksheet for?
 - On a scale of 1 (not useful at all) to 7 (essential) how would you rate its usefulness?
 - What do you like about the worksheet?
 - What do you not like?
