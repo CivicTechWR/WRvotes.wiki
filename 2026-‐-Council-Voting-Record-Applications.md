@@ -39,6 +39,10 @@ https://zoning.colinknapp.com/
 - Has lots of info but navigation is not easy (how do I find Kitchener info?)
 - Links directly to meeting summaries
 
+### Ryan's Council App
+
+https://muni.infornography.ca/kitchener/councils
+
 ### For the Record - Policy Shift
 
 https://fortherecord.policyshift.ca/
