@@ -66,3 +66,14 @@ Rory White's project for the National Observer
 https://openparliament.ca/
 
 - For Federal (and provincial?) government, not municipal councils
+
+### Vote Social
+
+https://vote-social.ca/
+
+Peter Davis's project. He wants to have content both during elections and between them.
+
+
+### Open Council
+
+https://opencouncil.ca/ out of Belleville
